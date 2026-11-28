@@ -16,6 +16,11 @@ test_cases:
     GH_FUEL_LEVEL: null
   response: 7C805621022FFFF
 - expected_values:
+    GH_FUEL_LEVEL: 64.87
+  response: |-
+    7E803410400
+    7C8056210221957
+- expected_values:
     GH_FUEL_LEVEL: 20.92
   response: |-
     7E80341112C
@@ -26,25 +31,20 @@ test_cases:
     7E803411132
     7C8056210220831
 - expected_values:
+    GH_FUEL_LEVEL: 65
+  response: |-
+    7EA0341044D
+    7C8056210221964
+- expected_values:
     GH_FUEL_LEVEL: 20.94
   response: |-
     7EA03411132
     7C805621022082E
 - expected_values:
-    GH_FUEL_LEVEL: 65
-  response: |-
-    7EA03411132
-    7C8056210221964
-- expected_values:
     GH_FUEL_LEVEL: 15.11
   response: |-
     7EA044131409E
     7C80562102205E7
-- expected_values:
-    GH_FUEL_LEVEL: 20.86
-  response: |-
-    7ED03411133
-    7C8056210220826
 - expected_values:
     GH_FUEL_LEVEL: 20.97
   response: |-
