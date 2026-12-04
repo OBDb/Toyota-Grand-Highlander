@@ -51,7 +51,7 @@ test_cases:
     7EA044131409E
     7C80562102205E7
 - expected_values:
-    GH_FUEL_LEVEL: 20.97
+    GH_FUEL_LEVEL: 43.27
   response: |-
-    7EE03411132
-    7C8056210220831
+    7EE03410400
+    7C80562102210E7
