@@ -13,6 +13,11 @@ test_cases:
     GH_12V_V_V2: 14.47858
   response: 7DA056215EE2E00
 - expected_values:
+    GH_12V_V_V2: 12.90618
+  response: |-
+    7E803410400
+    7DA056215EE2936
+- expected_values:
     GH_12V_V_V2: 13.84962
   response: |-
     7E803411132
@@ -27,11 +32,6 @@ test_cases:
   response: |-
     7E803411132
     7DA056215EE2D30
-- expected_values:
-    GH_12V_V_V2: 14.1641
-  response: |-
-    7EA0341112C
-    7DA056215EE2D10
 - expected_values:
     GH_12V_V_V2: 12.90618
   response: |-
