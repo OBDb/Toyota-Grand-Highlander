@@ -1,8 +1,8 @@
 command_id: 7D2.7DA.2215EE
 test_cases:
 - expected_values:
-    GH_12V_V_V2: 11.64826
-  response: 7DA056215EE25A0
+    GH_12V_V_V2: 11.33378
+  response: 7DA056215EE24BE
 - expected_values:
     GH_12V_V_V2: 12.5917
   response: 7DA056215EE28FE
