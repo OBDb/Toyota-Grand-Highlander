@@ -4,5 +4,8 @@ test_cases:
     GH_SHIFT: P
   response: 7DA056210610001
 - expected_values:
+    GH_SHIFT: R
+  response: 7DA056210610202
+- expected_values:
     GH_SHIFT: D
   response: 7DA056210610608
